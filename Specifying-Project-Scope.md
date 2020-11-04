@@ -32,7 +32,7 @@
 
 # 3. Story Board
 
-Glitzer stift..
+Glitzer stift.
 1. Describe
 ![](https://github.com/gueli20/THI_project/blob/main/PHOTO-2020-11-04-15-06-02.jpg)
 
@@ -63,7 +63,7 @@ What we don´t have:
 **Interaction techniques:**
 * Instruction Tutorial at the beginning
 * Marker points
-* Footsteps in the floor
+* Footsteps on the floor
 
 **Outline of the planned implementation:**
 
