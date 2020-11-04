@@ -33,13 +33,17 @@
 # 3. Story Board
 
 Glitzer stift.
-1. Describe
-![](https://github.com/gueli20/THI_project/blob/main/PHOTO-2020-11-04-15-06-02.jpg)
-
-2. Describe
+1. Welcome
+The first View will be from the outside, to get a connection with the Museum. Because it is an actual Museum we will start right in front of the Museum, so there will be a connection to the real world. 
 ![](https://github.com/gueli20/THI_project/blob/main/PHOTO-2020-11-04-15-06-02%202.jpg)
 
-3. Describe
+2. Tutorial
+Most of the users won´t have any experiences with Virtual Reality, so it´s important to give a short but informativ Tutorial before the expierence starts.
+![](https://github.com/gueli20/THI_project/blob/main/PHOTO-2020-11-04-15-06-02.jpg)
+
+3. Experience
+After acclimatising, the user will be able to jump from Hotspot to Hotspot. When focusing on a Marker, either text appears or the Audiofile (if available).
+They can interact with the art piece if they focus on a Marker
 ![](https://github.com/gueli20/THI_project/blob/main/PHOTO-2020-11-04-15-06-01.jpg)
 
 
