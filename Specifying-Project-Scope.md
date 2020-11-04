@@ -29,7 +29,46 @@ As Laura Hain,
 
 # 3. Story Board
 
-# 4. Outline of the planned implementation
+# 4. Requirements
+
+**Software:**
+* Pano 2 VR or unity3D
+* (Adobe Creative Suite)
+
+**Hardware:**
+We have:
+VR-glasses
+
+We don´t have:
+Tripod 
+360° camera
+(Microphone)
+
+
+interaction techniques:
+Instruction Tutorial at the beginning
+Marker points
+Footsteps in the floor
+
+
+
+outline of the planned implementation:
+
+1.
+2.
+3.
+4.
+5.
+6.
+
+
+work packages:
+programming: XY person
+Video/photo
+Media design
+(Audio Editing)
+
+Outline of the planned implementation
 
 1. 
 
