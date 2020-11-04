@@ -23,9 +23,13 @@
 
 # 2. User Stories
 
-As Hans Meier, 
-
-As Laura Hain, 
+* As a manager, I want to be able to understand my colleagues' progress, so I can better report our success and failures. 
+* As a 60 year old person, I want to sit and enjoy the the whole museum experience 
+* As I am technology enthusiast, I want to explore more into Virtual Reality
+* As I am a student, I want to experience virtual Map for my Project
+* As I am Introvert, I want to experience real time without going out in public
+* As a Librarian, I want to give people Virtual Experience in the Library. 
+* As a lab assistant, I want to give my student Virtual Experience in the lab  
 
 # 3. Story Board
 
@@ -53,7 +57,7 @@ What we don´t have:
 
 **Outline of the planned implementation:**
 
-1.
+1. Making pictures and videos with the 360° camera and the tripod
 2.
 3.
 4.
