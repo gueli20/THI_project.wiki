@@ -1,6 +1,6 @@
 # 1. Personas
 
-### Hans Meier
+**Hans Meier**
 
 ![](https://image.shutterstock.com/image-photo/portrait-handsome-man-smiling-600w-525264961.jpg)
 
@@ -36,23 +36,22 @@ As Laura Hain,
 * (Adobe Creative Suite)
 
 **Hardware:**
-We have:
-VR-glasses
 
-We don´t have:
-Tripod 
-360° camera
-(Microphone)
+What we have:
+* VR-glasses
+* Computer
 
+What we don´t have:
+* Tripod 
+* 360° camera
+* (Microphone)
 
-interaction techniques:
-Instruction Tutorial at the beginning
-Marker points
-Footsteps in the floor
+**interaction techniques:**
+* Instruction Tutorial at the beginning
+* Marker points
+* Footsteps in the floor
 
-
-
-outline of the planned implementation:
+**outline of the planned implementation:**
 
 1.
 2.
@@ -62,13 +61,8 @@ outline of the planned implementation:
 6.
 
 
-work packages:
-programming: XY person
-Video/photo
-Media design
-(Audio Editing)
-
-Outline of the planned implementation
-
-1. 
-
+**Work packages:**
+* programming: XY person
+* Video/photo
+* Media design
+* (Audio Editing)
