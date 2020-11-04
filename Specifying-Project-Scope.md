@@ -58,11 +58,16 @@ What we don´t have:
 **Outline of the planned implementation:**
 
 1. Making pictures and videos with the 360° camera and the tripod
-2.
-3.
-4.
+2. Editing and cutting the material
+3. Pano 2 VR ????
+4. 
 5.
-6.
+6. Export it as a XY File
+7. 
+8. Make a Usability Test with someone from the university/other people
+9. Implement the changes in Pano 2 VR again
+10. Export it as a XY File
+
 
 
 **Work packages:**
