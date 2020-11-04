@@ -1,6 +1,6 @@
 # 1. Personas
 
-## Hans Meier
+### Hans Meier
 
 ![](https://image.shutterstock.com/image-photo/portrait-handsome-man-smiling-600w-525264961.jpg)
 
@@ -11,7 +11,7 @@
 * has no experience with AR/VR
 * likes art and goes often to art exhibitions
 
-## Laura Hain
+**Laura Hain**
 
 ![](https://image.shutterstock.com/image-photo/excited-gamer-girl-headset-mic-600w-1430159324.jpg)
 
