@@ -18,7 +18,7 @@
 * 24 years old
 * born in Germany
 * studies and lives in London
-* likes technique, especially VR and AR 
+* likes technologies, especially VR and AR 
 * likes gaming
 
 # 2. User Stories
