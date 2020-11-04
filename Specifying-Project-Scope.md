@@ -31,9 +31,16 @@
 * As a lab assistant, I want to give my student Virtual Experience in the lab  
 
 # 3. Story Board
+
+Glitzer stift..
 1. Describe
 ![](https://github.com/gueli20/THI_project/blob/main/PHOTO-2020-11-04-15-06-02.jpg)
+
+2. Describe
 ![](https://github.com/gueli20/THI_project/blob/main/PHOTO-2020-11-04-15-06-02%202.jpg)
+
+3. Describe
+![](https://github.com/gueli20/THI_project/blob/main/PHOTO-2020-11-04-15-06-01.jpg)
 
 
 # 4. Requirements
