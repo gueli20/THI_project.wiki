@@ -31,6 +31,7 @@
 * As a lab assistant, I want to give my student Virtual Experience in the lab  
 
 # 3. Story Board
+1. ![](a9b81d3c-0033-4397-9eef-d15bc9eb43c2.jpeg)
 
 # 4. Requirements
 
