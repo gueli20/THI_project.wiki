@@ -22,13 +22,12 @@
 * likes gaming
 
 # 2. User Stories
-
-* As a manager, I want to be able to understand my colleagues' progress, so I can better report our success and failures. 
-* As a 60 year old person, I want to sit and enjoy the the whole museum experience 
-* As I am technology enthusiast, I want to explore more into Virtual Reality
+ 
+* As a 60-year-old person, I want to sit and enjoy the whole museum experience 
+* As I am a technology enthusiast, I want to explore more into Virtual Reality
 * As I am a student, I want to experience virtual Map for my Project
-* As I am Introvert, I want to experience real time without going out in public
-* As a Librarian, I want to give people Virtual Experience in the Library. 
+* As I am an Introvert, I want to experience real-time without going out in public
+* As a Librarian, I want to give people a Virtual Experience in the Library. 
 * As a lab assistant, I want to give my student Virtual Experience in the lab  
 
 # 3. Story Board
@@ -62,11 +61,11 @@ What we don´t have:
 3. Description of the art pieces and the museum
 4. Pano 2 VR ????
 5.
-6. Export it as a XY File
+6. Export it as an XY File
 7. 
 8. Make a Usability Test with someone from the university/other people
 9. Implement the changes in Pano 2 VR again
-10. Export it as a XY File
+10. Export it as an XY File
 
 
 
