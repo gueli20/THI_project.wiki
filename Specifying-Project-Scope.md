@@ -68,15 +68,18 @@ What we don´t have:
 **Outline of the planned implementation:**
 
 1. Making pictures and videos with the 360° camera and the tripod
-2. Editing and cutting the material
-3. Description of the art pieces and the museum
-4. Pano 2 VR ????
-5.
-6. Export it as an XY File
-7. 
-8. Make a Usability Test with someone from the university/other people
+2. removing the faces/Tripod etc.
+3. put pictures to Pano2VR
+4. level up pictures and sort them to the right order
+5. Adding Hotspots
+6. Linking Hotspots with Media (Descirbtion 
+   Text/Audio etc.)
+6. linking to the Website of the Museum
+7. Export the File
+8. Make a Usability Test with someone from the 
+   university/other people
 9. Implement the changes in Pano 2 VR again
-10. Export it as an XY File
+10. Export it the File
 
 
 
