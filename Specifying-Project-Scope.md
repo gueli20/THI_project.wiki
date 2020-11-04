@@ -32,6 +32,9 @@
 
 # 3. Story Board
 
+Glitter Pen will be virtual 
+Pencil is real
+
 1. Welcome
 The first View will be from the outside, to get a connection with the Museum. Because it is an actual Museum we will start right in front of the Museum, so there will be a connection to the real world. 
 
