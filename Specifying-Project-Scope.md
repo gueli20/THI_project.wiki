@@ -46,12 +46,12 @@ What we don´t have:
 * 360° camera
 * (Microphone)
 
-**interaction techniques:**
+**Interaction techniques:**
 * Instruction Tutorial at the beginning
 * Marker points
 * Footsteps in the floor
 
-**outline of the planned implementation:**
+**Outline of the planned implementation:**
 
 1.
 2.
