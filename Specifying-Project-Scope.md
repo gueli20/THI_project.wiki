@@ -59,8 +59,8 @@ What we don´t have:
 
 1. Making pictures and videos with the 360° camera and the tripod
 2. Editing and cutting the material
-3. Pano 2 VR ????
-4. 
+3. Description of the art pieces and the museum
+4. Pano 2 VR ????
 5.
 6. Export it as a XY File
 7. 
