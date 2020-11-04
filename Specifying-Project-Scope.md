@@ -95,7 +95,6 @@ What we don´t have:
 
 
 **Work packages:**
-* programming: XY person
 * Video/photo
 * Media design
 * (Audio Editing)
