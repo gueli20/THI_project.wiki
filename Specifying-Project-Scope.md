@@ -36,19 +36,19 @@ Glitter Pen will be virtual
 Pencil is real
 
 1. Welcome
-The first View will be from the outside, to get a connection with the Museum. Because it is an actual Museum we will start right in front of the Museum, so there will be a connection to the real world. 
+The first view will be from the outside, to get a connection with the Museum. Because it is an actual Museum we will start right in front of the Museum, so there will be a connection to the real world. 
 
 ![](https://github.com/gueli20/THI_project/blob/main/PHOTO-2020-11-04-15-06-02%202.jpg)
 
 2. Tutorial
 
-Most of the users won´t have any experiences with Virtual Reality, so it´s important to give a short but informativ Tutorial before the expierence starts.
+Most of the users won´t have any experiences with Virtual Reality, so it´s important to give a short but informative Tutorial before the experience starts.
 
 ![](https://github.com/gueli20/THI_project/blob/main/PHOTO-2020-11-04-15-06-02.jpg)
 
 3. Experience
 
-After acclimatising, the user will be able to jump from Hotspot to Hotspot. When focusing on a Marker, either text appears or the Audiofile (if available).
+After acclimatizing, the user will be able to jump from Hotspot to Hotspot. When focusing on a Marker, either text appears or the Audiofile (if available).
 They can interact with the art piece if they focus on a Marker
 
 ![](https://github.com/gueli20/THI_project/blob/main/PHOTO-2020-11-04-15-06-01.jpg)
@@ -83,14 +83,44 @@ What we don´t have:
 3. put pictures to Pano2VR
 4. level up pictures and sort them to the right order
 5. Adding Hotspots
-6. Linking Hotspots with Media (Descirbtion 
+6. Linking Hotspots with Media (Description 
    Text/Audio etc.)
-6. linking to the Website of the Museum
+6. link to the Website of the Museum
 7. Export the File
 8. Make a Usability Test with someone from the 
    university/other people
 9. Implement the changes in Pano 2 VR again
-10. Export it the File
+10. Export the File
+
+Documentation
+
+Adding Images
+For the Prototype, we downloaded some Pictures with a watermark
+You can Drag + drop or click on the button.
+
+
+Leveling
+With your mouse in the viewer, press the “L” Key and level your picture with the mouse
+
+
+Adding hotspots
+Slide to the left of the picture to open the modes
+Klick on point hotspot to tag the Picture with text
+Double click on the place you want to put it
+
+
+
+Link Hotspots
+You need to switch the Type to “Tour Node” in order to link the Pictures. Only then you can choose your Link Target URL to link another picture.
+
+
+
+Viewpoint
+In order to have the perfect starting viewpoint you maybe need to rotate the picture first.
+
+
+
+Style (Skins)
 
 
 
