@@ -35,6 +35,7 @@ In order to have the perfect starting viewpoint you maybe need to rotate the pic
 
 
 **Style (Skins):**
+
 ![](https://github.com/gueli20/THI_project/blob/main/5.png)
 ![](https://github.com/gueli20/THI_project/blob/main/6.png)
 ![](https://github.com/gueli20/THI_project/blob/main/7.png)
