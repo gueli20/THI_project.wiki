@@ -22,12 +22,14 @@ Double click on the place you want to put it.
 **Link Hotspots:**
 
 You need to switch the type to “Tour Node” in order to link the pictures. Only then you can choose your link Target-URL to link another picture.
+
 ![](https://github.com/gueli20/THI_project/blob/main/3.png)
 
 
 **Viewpoint:**
 
 In order to have the perfect starting viewpoint you maybe need to rotate the picture first.
+
 ![](https://github.com/gueli20/THI_project/blob/main/4.png)
 
 
