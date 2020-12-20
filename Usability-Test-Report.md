@@ -1,5 +1,5 @@
 
-**## Usability Report**
+** Usability Report**
 
 We created questions to test the usability of VR app and we got 17 responses.
 We got the following results
