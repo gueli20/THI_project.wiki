@@ -29,3 +29,13 @@ Not Informative to Informative
 Confusing to Clear
 
 ![Screenshot (68)](https://user-images.githubusercontent.com/73580380/102717189-fb3b3100-42e0-11eb-86d8-442f360ec1e2.png)
+
+
+Boring to Exciting
+
+![Screenshot (69)](https://user-images.githubusercontent.com/73580380/102717221-38072800-42e1-11eb-937c-5f480fb5c466.png)
+
+
+Cluttered to Organized
+
+![Screenshot (70)](https://user-images.githubusercontent.com/73580380/102717268-81577780-42e1-11eb-868a-da39dd0b473e.png)
