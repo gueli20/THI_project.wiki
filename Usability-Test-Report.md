@@ -7,4 +7,4 @@ We got the following results
 [Report](https://docs.google.com/forms/d/1nIwt7rTebKsLlEGKK_Z42d2mK8wR_uAJ6EmZosjPg2g/edit?vc=0&c=0&w=1&flr=0#responses)
 
 
-![](file:///C:/Users/HARIS/Pictures/Screenshots/Screenshot%20(64).png)
+file:///C:/Users/HARIS/Pictures/Screenshots/Screenshot%20(64).png
