@@ -11,4 +11,4 @@ Between Annoying and Enjoyable
 
 
 Between Not Interesting and Interesting
-![](![Screenshot (65)](https://user-images.githubusercontent.com/73580380/102716961-7c91c400-42df-11eb-91d1-6e83687ea6bd.png))
+![Screenshot (65)](https://user-images.githubusercontent.com/73580380/102716961-7c91c400-42df-11eb-91d1-6e83687ea6bd.png))
