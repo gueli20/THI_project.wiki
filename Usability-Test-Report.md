@@ -20,3 +20,8 @@ Not Interesting to Interesting
 Slow to Fast
 
 ![Screenshot (66)](https://user-images.githubusercontent.com/73580380/102717043-0b064580-42e0-11eb-9fc2-e9a0fbd34de5.png)
+
+
+Not Informative to Informative
+
+![Screenshot (67)](https://user-images.githubusercontent.com/73580380/102717094-5caed000-42e0-11eb-8786-a4a68d1a80da.png)
