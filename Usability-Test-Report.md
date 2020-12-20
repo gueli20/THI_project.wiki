@@ -8,3 +8,7 @@ We got the following results
 
 Between Annoying and Enjoyable
 ![result 1](https://user-images.githubusercontent.com/73580380/102716837-ad252e00-42de-11eb-8ea6-2b9cda34cb47.png))
+
+
+Between Not Interesting and Interesting
+![](![Screenshot (65)](https://user-images.githubusercontent.com/73580380/102716961-7c91c400-42df-11eb-91d1-6e83687ea6bd.png))
