@@ -1,17 +1,24 @@
+### Table of content
+1. Summary of the Report
+2. Questionnaire Results
+3. Outline
 
-** Usability Report**
+## Summary
 
-We created questions to test the usability of VR app and we got 17 responses.
+We created questions to test the usability of VR-App and could do 17 usability tests.
 We got the following results
 
-[Report](https://docs.google.com/forms/d/1nIwt7rTebKsLlEGKK_Z42d2mK8wR_uAJ6EmZosjPg2g/edit?vc=0&c=0&w=1&flr=0#responses)
+You can click here to see the [Report].(https://docs.google.com/forms/d/1nIwt7rTebKsLlEGKK_Z42d2mK8wR_uAJ6EmZosjPg2g/edit?vc=0&c=0&w=1&flr=0#responses)
 
-## Annoying to Enjoyable
+Here are the responses
+
+## Questionnaire Results
+
+### Annoying to Enjoyable
 
 ![result 1](https://user-images.githubusercontent.com/73580380/102716837-ad252e00-42de-11eb-8ea6-2b9cda34cb47.png)
 
-
-## Not Interesting to Interesting
+**Not Interesting to Interesting**
 
 ![Screenshot (65)](https://user-images.githubusercontent.com/73580380/102716961-7c91c400-42df-11eb-91d1-6e83687ea6bd.png)
 
