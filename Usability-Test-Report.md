@@ -66,7 +66,8 @@ Over 70 % think the App is organized, whereas 5,9 % think it is rather cluttered
 
 Almost 90 % think that the App is innovative, the rest is neutral.
 
-**What did you like most about the VR-Application?
+**What did you like most about the VR-Application?**
+
 * Very futuristic
 * I like the idea doing art exhibitions in virtual spaces.
 * I like the idea of the app and think it is good it times of corona to develop something like this. I really like the environment and set up of the galary and building.
@@ -81,7 +82,7 @@ Almost 90 % think that the App is innovative, the rest is neutral.
 * nice surrounding, cool pictures, nice ideas and cool information
 * super interesting, i find the whole topic very fascinating.
 
-**Did something disturbed you? If yes, could you explain that?
+**Did something disturbed you? If yes, could you explain that?**
 
 * No
 * not really
@@ -96,7 +97,7 @@ Almost 90 % think that the App is innovative, the rest is neutral.
 * The gaze points were placed below the images, so you needed to actively tilt your head towards the ground to open and close the informative texts. Maybe a solution could be placing the gaze points on the left or right boarder of the image/text, or on the top right corner (similar to a cancel button).   Another point is the kind sudden and fast change of scenery when teleporting to another standpoint, for me this also induced some degree of simulator sickness.
 * only if the pictures gets "pixelig" but this was just a problem of the battery i guess ;)
 
-**Did you get VR sickness?
+**Did you get VR sickness?**
 
 * No (2x)
 * a bit (but always)
@@ -106,7 +107,7 @@ Almost 90 % think that the App is innovative, the rest is neutral.
 * A little bit, but probably due to the pixelated view (and I also get simulator sick quite easily).
 * a bit, but not that much
 
-**Did you miss any functions or information?
+**Did you miss any functions or information?**
 
 * No (2x)
 * maybe an info about the building?
@@ -117,7 +118,7 @@ Almost 90 % think that the App is innovative, the rest is neutral.
 * Maybe an introduction in the beginnning what the expo is about would be nice :)
 * maybe a "way" to understand how to go from one picture to another (maybe extra gaze (these llittle dots, don't know if i wrote it right;) ) for moving and extra gaze for opening information)
 
-**Would you like to add anything into the VR-App?
+**Would you like to add anything into the VR-App?**
 
 * No (2x)
 * an Aquarium :)
@@ -130,6 +131,6 @@ Almost 90 % think that the App is innovative, the rest is neutral.
 * sound, audio guide
 * You could also add some background music, that the person feels more immeresed in the environment.
 
-## Outline
+## 3. Outline
 
 As we got a lot of feedback and recommondations we want to implement them into our VR-App. E.g. giving them more information about the exhibition or putting music to the App etc.
