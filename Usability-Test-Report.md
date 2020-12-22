@@ -1,9 +1,9 @@
 ### Table of content
-1. Summary of the Report
-2. Questionnaire Results
+1. Summary
+2. Survey Results
 3. Outline
 
-## Summary
+## 1. Summary
 
 We created questions to test the usability of VR-App and could do 17 usability tests.
 We got the following results
@@ -12,9 +12,9 @@ You can click here to see the [Report].(https://docs.google.com/forms/d/1nIwt7rT
 
 Here are the responses
 
-## Questionnaire Results
+## 2. Survey Results
 
-### Annoying to Enjoyable
+**Annoying to Enjoyable**
 
 ![result 1](https://user-images.githubusercontent.com/73580380/102716837-ad252e00-42de-11eb-8ea6-2b9cda34cb47.png)
 
@@ -23,36 +23,36 @@ Here are the responses
 ![Screenshot (65)](https://user-images.githubusercontent.com/73580380/102716961-7c91c400-42df-11eb-91d1-6e83687ea6bd.png)
 
 
-## Slow to Fast
+**Slow to Fast**
 
 ![Screenshot (66)](https://user-images.githubusercontent.com/73580380/102717043-0b064580-42e0-11eb-9fc2-e9a0fbd34de5.png)
 
 
-## Not Informative to Informative
+**Not Informative to Informative**
 
 ![Screenshot (67)](https://user-images.githubusercontent.com/73580380/102717094-5caed000-42e0-11eb-8786-a4a68d1a80da.png)
 
 
-## Confusing to Clear
+**Confusing to Clear
 
 ![Screenshot (68)](https://user-images.githubusercontent.com/73580380/102717189-fb3b3100-42e0-11eb-86d8-442f360ec1e2.png)
 
 
-## Boring to Exciting
+**Boring to Exciting
 
 ![Screenshot (69)](https://user-images.githubusercontent.com/73580380/102717221-38072800-42e1-11eb-937c-5f480fb5c466.png)
 
 
-## Cluttered to Organized
+**Cluttered to Organized**
 
 ![Screenshot (70)](https://user-images.githubusercontent.com/73580380/102717268-81577780-42e1-11eb-868a-da39dd0b473e.png)
 
 
-## Conservative to Innovative
+**Conservative to Innovative**
 
 ![Screenshot (71)](https://user-images.githubusercontent.com/73580380/102717304-bf549b80-42e1-11eb-9761-4dc5c7ec461d.png)
 
-## What did you like most about the VR-Application?
+**What did you like most about the VR-Application?
 * Very futuristic
 * I like the idea doing art exhibitions in virtual spaces.
 * I like the idea of the app and think it is good it times of corona to develop something like this. I really like the environment and set up of the galary and building.
@@ -67,7 +67,7 @@ Here are the responses
 * nice surrounding, cool pictures, nice ideas and cool information
 * super interesting, i find the whole topic very fascinating.
 
-## Did something disturbed you? If yes, could you explain that?
+**Did something disturbed you? If yes, could you explain that?
 
 * No
 * not really
@@ -82,7 +82,7 @@ Here are the responses
 * The gaze points were placed below the images, so you needed to actively tilt your head towards the ground to open and close the informative texts. Maybe a solution could be placing the gaze points on the left or right boarder of the image/text, or on the top right corner (similar to a cancel button).   Another point is the kind sudden and fast change of scenery when teleporting to another standpoint, for me this also induced some degree of simulator sickness.
 * only if the pictures gets "pixelig" but this was just a problem of the battery i guess ;)
 
-## Did you get VR sickness?
+**Did you get VR sickness?
 
 * No
 * no
@@ -93,7 +93,7 @@ Here are the responses
 * A little bit, but probably due to the pixelated view (and I also get simulator sick quite easily).
 * a bit, but not that much
 
-## Did you miss any functions or information?
+**Did you miss any functions or information?
 
 * No
 * no
@@ -105,7 +105,7 @@ Here are the responses
 * Maybe an introduction in the beginnning what the expo is about would be nice :)
 * maybe a "way" to understand how to go from one picture to another (maybe extra gaze (these llittle dots, don't know if i wrote it right;) ) for moving and extra gaze for opening information)
 
-## Would you like to add anything into the VR-App?
+**Would you like to add anything into the VR-App?
 
 * No
 * an Aquarium :)
