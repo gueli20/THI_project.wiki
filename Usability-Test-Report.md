@@ -9,7 +9,7 @@ We conducted a usability test in THI's VR lab with our prototype version that co
 
 We created questions to test the usability of the VR-App. One part of the questions were tick questions and one part was open questions. In summary, the vast majority found the app to be quite good. They found the App as really enjoyable and liked the university building of TH Nürnberg, the surrounding, and the pictures a lot. Especially in Corona-times, a virtual exhibition is a good idea. Some Test-Users got VR-sickness and some found that it was hard to understand how to gaze the points and switch to the next picture.
 
-You can click here to see the [Questionnaire Answers](ttps://docs.google.com/forms/d/1nIwt7rTebKsLlEGKK_Z42d2mK8wR_uAJ6EmZosjPg2g/edit?vc=0&c=0&w=1&flr=0#responses).
+You can click here to see the[Questionnaire Answers](ttps://docs.google.com/forms/d/1nIwt7rTebKsLlEGKK_Z42d2mK8wR_uAJ6EmZosjPg2g/edit?vc=0&c=0&w=1&flr=0#responses)
 
 You can click here to see the first [Prototype](https://preview.npi.re/shila-prototype-2/dev/).
 
