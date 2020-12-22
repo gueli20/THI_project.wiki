@@ -5,52 +5,58 @@
 
 ## 1. Summary
 
-We created questions to test the usability of VR-App and could do 17 usability tests.
-We got the following results
+We conducted a usability test in THI's VR lab with our prototype version that could be opened with any smartphone. We then placed the smartphone in our VR cardboad and began the test. During the test, comments, overall satisfaction ratings, questions, and feedback were documented. Afterwards, participants were also allowed to fill out a questionnaire on the computer. Some tests we did also with family, friends with our own cardboards or sent them a link to our App. In total we could do 17 usability tests.
+
+We created questions to test the usability of the VR-App. One part of the questions were tick questions and one part were open questions. In summary, the vast majority found the app to be quite good. They found the App as really enjoyable and liked the university building of TH Nürnberg, the surrounding and the pictures a lot. Especially in Corona-times a virtual exhibition is a good idea. Some Test-Users got VR-sickness and some found that it was hard to understand how to gaze the points and switch to the next picture.
 
 You can click here to see the [Report].(https://docs.google.com/forms/d/1nIwt7rTebKsLlEGKK_Z42d2mK8wR_uAJ6EmZosjPg2g/edit?vc=0&c=0&w=1&flr=0#responses)
 
-Here are the responses
+
 
 ## 2. Survey Results
+
+One part of the questions were tick questions, where pairs of contrasting attributes that may apply to the product were shown. The tick circles between the attributes represent gradations between the opposites. The Test-User can choose the most suitable attributes of his/her impression. Here you can see the results:
 
 **Annoying to Enjoyable**
 
 ![result 1](https://user-images.githubusercontent.com/73580380/102716837-ad252e00-42de-11eb-8ea6-2b9cda34cb47.png)
+94,1 % think the VR-App is enjoyable / very enjoyable, which is a very good resonance. Only one Test-User was neutral.
 
 **Not Interesting to Interesting**
 
 ![Screenshot (65)](https://user-images.githubusercontent.com/73580380/102716961-7c91c400-42df-11eb-91d1-6e83687ea6bd.png)
-
+Regarding the attribute "interesting", only one Test-User found the App not interesting.
 
 **Slow to Fast**
 
 ![Screenshot (66)](https://user-images.githubusercontent.com/73580380/102717043-0b064580-42e0-11eb-9fc2-e9a0fbd34de5.png)
-
+10/17 Test-User think the App is fast and 7/17 were neutral. Some Test-Users said that neutral means for them, that it is a good speed. 
 
 **Not Informative to Informative**
 
 ![Screenshot (67)](https://user-images.githubusercontent.com/73580380/102717094-5caed000-42e0-11eb-8786-a4a68d1a80da.png)
-
+More than 80 % found the App as informative, whereas only one person think it is not informative.
 
 **Confusing to Clear
 
 ![Screenshot (68)](https://user-images.githubusercontent.com/73580380/102717189-fb3b3100-42e0-11eb-86d8-442f360ec1e2.png)
-
+Over 70 % think the App is rather clear, whereas 29,4 % think tend to think it is confusing.
 
 **Boring to Exciting
 
 ![Screenshot (69)](https://user-images.githubusercontent.com/73580380/102717221-38072800-42e1-11eb-937c-5f480fb5c466.png)
-
+Everyone think the App is rather exiting.
 
 **Cluttered to Organized**
 
 ![Screenshot (70)](https://user-images.githubusercontent.com/73580380/102717268-81577780-42e1-11eb-868a-da39dd0b473e.png)
+Over 70 % think the App is organized, whereas 5,9 % think it is rather cluttered.
 
 
 **Conservative to Innovative**
 
 ![Screenshot (71)](https://user-images.githubusercontent.com/73580380/102717304-bf549b80-42e1-11eb-9761-4dc5c7ec461d.png)
+Almost 90 % think that the App is innovative, the rest is neutral.
 
 **What did you like most about the VR-Application?
 * Very futuristic
@@ -84,8 +90,7 @@ Here are the responses
 
 **Did you get VR sickness?
 
-* No
-* no
+* No (2x)
 * a bit (but always)
 * yes unfortunately
 * Yes sometimes
@@ -95,8 +100,7 @@ Here are the responses
 
 **Did you miss any functions or information?
 
-* No
-* no
+* No (2x)
 * maybe an info about the building?
 * Yes I think a hint about how to use the app at the beginning and hints for the gaze points would be good. I also didnt really understand that I cant walk by myself but I actually move when I look through the different pictures. I naturally started walking like in a real galary because everything seemed so real. The gaze points probably have another color or a hint to discover them on first glance.
 * I wanted to have some Instructions. I didn't know what these points are. And what they mean??
@@ -107,15 +111,13 @@ Here are the responses
 
 **Would you like to add anything into the VR-App?
 
-* No
+* No (2x)
 * an Aquarium :)
 * Hints, warning/hint colors for the gaze points, (elevator) music?
 * More Pictures
 * a little instruction for the gaze points. that I know what I should do
 * maybe some kind of navigation (arrows on the bottom etc.)
-* no
 * music
 * Maybe an option to go back
 * sound, audio guide
 * You could also add some background music, that the person feels more immeresed in the environment.
-
