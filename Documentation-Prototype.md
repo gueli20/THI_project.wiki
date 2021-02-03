@@ -43,8 +43,44 @@ In order to have the perfect starting viewpoint you maybe need to rotate the pic
 
 **VR available**
 
+Double Click on Mouse Click
 ![](https://github.com/gueli20/THI_project/blob/main/8.png)
 
-Double Click on Mouse Click
+**Cardboard**
+
+If you enter the link with your phone, you can have an walkthrough.
+
+
+You can enter the rooms, if you focus on the Hotspots.
+
+**Set Default View**
+
+With the right click in the view, you can set the default view (starting position) of the 360 picture.
+
+**Revit**
+
+The Building is created in Revit an Autodesk Program which intended for BIM Building Information Modelling) Data. To put the Photographies in the Building we need to get acces to the inside.
+The view must be switched to 3D View.
+
+than you can click on the blue borders to make some 3D Cuts.
+
+
+**VR Viewer**
+
+[Link to VR-Viewer]( https://www.vrtourviewer.com/docs/add-tours-oculus-go-storage/)
+
+Problems to download with sidequest
+
+**Infopoints**
+
+You can add infopoints to the Pictures with a ‘Hotspot you declare as an infopoint.
+
+Infopoints are not available for Cardboards, you can only see them in the Webbrowser.
+
+**Guide**
+
+For better understanding the functions of the Experience, we put a Guide at the beginning. Since the Pictures are 360°, we needed to edit the picture in photoshop.
+
+
 
 **Implementing music (.mp3)** 
