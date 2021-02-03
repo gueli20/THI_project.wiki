@@ -6,7 +6,7 @@ The Team Members are Shila Rastizadeh, Esha Anees, Gülsüm Sanverdi.
 
 ## 2. Idea
 
-The idea is to create a virtual tour through an exhibition. Imagine teleporting yourself from one 360° view to another one and having the possibility to interact with an art piece in Virtual Reality. You can easily sit at home and have a virtual tour through a museum and even display further information about the artworks. There will be some buttons you can click to get extra information like the background story or how the art piece was made. This could be displayed as  a text or you will get audio feedback. If there is already an audio guide for the exhibition we could implement them too. 
+The idea is to create a virtual tour through an exhibition. Imagine teleporting yourself from one 360° view to another one and having the possibility to interact with an art piece in Virtual Reality. You can easily sit at home and have a virtual tour through an exhibition and even display further information about the artworks. There will be some buttons you can click to get extra information like the background story or how the art piece was made. This could be displayed as  a text or you will get audio feedback. If there is already an audio guide for the exhibition we could implement them too. 
 
 ## 3. Motivation
  
@@ -41,6 +41,4 @@ The viewer can easily interact with an art piece via “noobsies” (i don't kno
 
 https://dfa100.jscriba.de/
 
-IDEAS
-Mood board
 
