@@ -50,7 +50,6 @@ Most of the users won´t have any experiences with Virtual Reality, so it´s imp
 
 After acclimatizing, the user will be able to jump from Hotspot to Hotspot. When focusing on a Marker, either text appears or the Audiofile (if available).
 They can interact with the art piece if they focus on a Marker
-
 ![](https://github.com/gueli20/THI_project/blob/main/PHOTO-2020-11-04-15-06-01.jpg)
 
 
