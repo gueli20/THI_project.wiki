@@ -49,7 +49,7 @@ Double Click on Mouse Click
 **Cardboard**
 
 If you enter the link with your phone, you can have an walkthrough.
-
+![](https://github.com/gueli20/THI_project/blob/main/Bild2.png)
 
 You can enter the rooms, if you focus on the Hotspots.
 
